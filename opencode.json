@@ -33,11 +33,25 @@
       "env": ["SARVAM_API_KEY"],
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-        "baseURL": "https://api.sarvam.ai/v2"
+        "baseURL": "https://api.sarvam.ai/v1"
+      },
+      "compatibility": {
+        "maxTokensField": "max_tokens",
+        "streamUsage": false,
+        "supportsPromptCacheKey": false,
+        "reasoningField": "reasoning_content"
       },
       "models": {
         "sarvam-105b": {
-          "name": "Sarvam 105B"
+          "name": "Sarvam 105B",
+          "limit": { "context": 128000, "output": 4096 },
+          "capabilities": {
+            "tools": true,
+            "freeform": [],
+            "input": ["text"],
+            "output": ["text"],
+            "reasoning": { "supported": true, "effort": ["low", "high"] }
+          }
         }
       }
     }
