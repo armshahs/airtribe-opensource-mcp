@@ -36,8 +36,8 @@
         "baseURL": "https://api.sarvam.ai/v2"
       },
       "models": {
-        "glm5.3": {
-          "name": "Sarvam GLM 5.3"
+        "sarvam-105b": {
+          "name": "Sarvam 105B"
         }
       }
     }
