@@ -1,6 +1,6 @@
 # Build a Remote MCP Server with Open-Source Models
 
-In this workshop you use [OpenCode](https://opencode.ai) and Sarvam 105B to build an MCP server, run it on your machine, expose it with ngrok, and test it in ChatGPT or the Cloudflare AI Playground. You can also generate keys from Groq and NVIDIA and switch to those models inside OpenCode.
+In this workshop you use [OpenCode](https://opencode.ai) and a free open-source model to build an MCP server, run it on your machine, and test it in the same OpenCode terminal. OpenCode already includes free models, so you do not need an API key for this tutorial.
 
 This repository is the starter. It does not include the server yet. OpenCode reads `prompt.json` and creates the server under `src/`.
 
@@ -8,11 +8,11 @@ This repository is the starter. It does not include the server yet. OpenCode rea
 
 1. Clone your GitHub repository.
 2. Install OpenCode.
-3. Generate a Sarvam API key.
+3. (Optional) Add an API key.
 4. Run the AI implementation.
 5. Run the MCP server locally.
-6. Expose the server through ngrok.
-7. Test the remote MCP in ChatGPT or the Cloudflare AI Playground.
+6. Reload OpenCode and confirm the MCP.
+7. Ask the MCP questions in OpenCode.
 
 ## 1. Clone your GitHub repository
 
@@ -39,8 +39,6 @@ If you do not have Git on your laptop, skip the clone command. Open the [GitHub 
 ```bash
 cd airtribe-opensource-mcp/
 ```
-
-### 1.5 Rename `.env.example` to `.env`
 
 ## 2. Install OpenCode
 
@@ -92,143 +90,25 @@ From the folder where you ran `git clone`, open the project. The folder name and
 cd airtribe-opensource-mcp
 ```
 
-Stay in this folder. You will start OpenCode after the API keys are in `.env`.
+Stay in this folder. You will start OpenCode in section 4.
 
-## 3. Generate a Sarvam API key
+## 3. API keys (optional)
 
-This workshop runs on Sarvam 105B through [Sarvam Token Factory](https://docs.sarvam.ai/api/token-factory). Create a Sarvam account before the workshop if you can. You can also create it during the session.
+This tutorial uses the free models provided inside OpenCode. You do not need a Sarvam, Groq, or NVIDIA API key.
 
-- [Sarvam Dashboard](https://dashboard.sarvam.ai)
-
-You can also generate keys from other platforms and switch to those models inside OpenCode:
-
-- [Groq Console](https://console.groq.com)
-- [NVIDIA Build](https://build.nvidia.com)
-
-The pages and the commands below are the same on Windows and Mac.
-
-### 3.1 Generate a Sarvam key
-
-1. Sign up on the [Sarvam Dashboard](https://dashboard.sarvam.ai).
-2. Open **API keys**.
-3. Generate an API subscription key.
-4. Copy it.
-
-This workshop uses Sarvam Token Factory's OpenAI-compatible API at `https://api.sarvam.ai/v2`. OpenCode is already set to `sarvam-105b`.
-
-Other model IDs on the same API:
-
-- `sarvam-105b`
-- `glm5.3`
-- `glm5.3-flash`
-- `gemma4`
-
-Check which models are available in the dashboard. Sarvam documents Token Factory and the OpenAI-compatible API in the [Token Factory docs](https://docs.sarvam.ai/api/token-factory).
-
-### 3.2 Add the Sarvam key to `.env`
-
-Open the `.env` file you created in section 1, in the repository root. Each key line is empty after the `=`. Paste your key there, with no spaces or quotes. Leave `PORT=3000`.
-
-A Sarvam line starts like this:
-
-```bash
-SARVAM_API_KEY=
-```
-
-After you paste a key, it looks like this. The value below is made up:
-
-```bash
-SARVAM_API_KEY=sk_sarvam_example_44c8e1a09b7d
-```
-
-If you also generated a Groq or NVIDIA key, paste it on its own line:
-
-```bash
-# Sarvam
-SARVAM_API_KEY=sk_sarvam_example_44c8e1a09b7d
-
-# Groq
-GROQ_API_KEY=gsk_example_91f3c0a7b2e84d6f
-
-# NVIDIA
-NVIDIA_API_KEY=nvapi-example-71ab90c4d2e64f10
-
-PORT=3000
-```
-
-The repository already includes `.env.example` with the same names and empty values. Do not commit `.env`. It holds your keys, and `.gitignore` already excludes it.
-
-### 3.3 Generate a Groq or NVIDIA key (optional)
-
-Skip this step if you only want Sarvam. Use it when you want another model available during the workshop.
-
-**Groq**
-
-1. Sign up at [Groq Console](https://console.groq.com).
-2. Open **API Keys**.
-3. Create a new API key.
-4. Copy the key and paste it into `GROQ_API_KEY` in `.env`.
-
-Groq's API is OpenAI-compatible. OpenCode is already set to `llama-3.3-70b-versatile`.
-
-**NVIDIA**
-
-1. Open [NVIDIA Build](https://build.nvidia.com).
-2. Sign in.
-3. Select a model from the NVIDIA NIM catalog.
-4. Choose the option to get an API key.
-5. Generate the key and copy it into `NVIDIA_API_KEY` in `.env`.
-6. Copy the model ID shown for that model and paste it into `opencode.json`, replacing `YOUR_NVIDIA_MODEL_ID`.
-
-NVIDIA's hosted inference endpoint is `https://integrate.api.nvidia.com/v1`.
-
-### 3.4 Start OpenCode with the keys loaded
-
-OpenCode does not load a project `.env` file by itself. Load it when you start OpenCode.
-
-From the project folder, install the dotenv CLI. This command is the same on Windows and Mac:
-
-```bash
-npm install -D dotenv-cli
-```
-
-Start OpenCode with the keys loaded:
-
-```bash
-npx dotenv -e .env -- opencode
-```
-
-The keys stay in `.env`. They are not written into `opencode.json`.
-
-### 3.5 Switch between providers
-
-Inside OpenCode, run:
-
-```text
-/models
-```
-
-The session starts on `sarvam/sarvam-105b`. If you added a Groq or NVIDIA key, you can switch among:
-
-- `sarvam/sarvam-105b`
-- `groq/llama-3.3-70b-versatile`
-- `nvidia/YOUR_NVIDIA_MODEL_ID`
-
-Use manual switching for this workshop. If Sarvam runs out of credits or hits a rate limit, switch to Groq or NVIDIA with `/models`.
-
-Do not set up automatic fallback. OpenCode's model list does not move you to another provider when credits run out. Automatic failover needs a separate gateway, such as LiteLLM, with OpenCode pointed at that gateway. That adds another component and another place the workshop can fail.
+If you want your own provider later, rename `.env.example` to `.env` and paste a key from [Sarvam](https://dashboard.sarvam.ai), [Groq](https://console.groq.com), or [NVIDIA Build](https://build.nvidia.com). Skip that for this tutorial and stay on a free OpenCode model.
 
 ## 4. Run the AI implementation
 
-Once the repository and API keys are configured, start OpenCode from the `airtribe-opensource-mcp` folder. This command works on both Windows and Mac:
+From the `airtribe-opensource-mcp` folder, start OpenCode. This command works on both Windows and Mac:
 
 ```bash
-npx dotenv -e .env -- opencode
+opencode
 ```
 
-If OpenCode is already open from section 3, use that session and skip to the prompt below.
+Inside OpenCode, run `/models` and select a free model.
 
-Inside OpenCode, enter:
+Then enter:
 
 ```text
 Read prompt.json and execute the instructions.
@@ -247,13 +127,11 @@ test and fix the application.
 At the end, show me the commands to run the server.
 ```
 
-OpenCode should now start building the application.
-
-If it runs out of credits, switch providers with `/models` and continue in the same repository.
+OpenCode should now start building the application. Leave this session open. You will come back to it in section 6.
 
 ## 5. Run the MCP server locally
 
-Once OpenCode has finished, you have a Node.js application in this folder. Run the commands below from `airtribe-opensource-mcp`. They work on both Windows (PowerShell or Command Prompt) and Mac (Terminal).
+Once OpenCode has finished, you have a Node.js application in this folder. Open a second terminal and run the commands below from `airtribe-opensource-mcp`. They work on both Windows (PowerShell or Command Prompt) and Mac (Terminal).
 
 ### 5.1 Install dependencies
 
@@ -301,102 +179,51 @@ Expected response:
 
 This confirms that the HTTP server is running. It does not yet prove that an MCP client can connect.
 
-## 6. Expose the server through ngrok
+## 6. Reload OpenCode and confirm the MCP
 
-Keep the server from section 5 running on port 3000. ngrok gives that local server a public HTTPS address.
+Keep the server from section 5 running. `opencode.json` already points OpenCode at `http://localhost:3000/mcp`.
 
-### 6.1 Create an ngrok account
-
-Sign up at [ngrok](https://ngrok.com) and copy your authentication token from the [dashboard](https://dashboard.ngrok.com/get-started/your-authtoken). The site is the same on Windows and Mac.
-
-### 6.2 Install ngrok
-
-**Windows (PowerShell):**
-
-```powershell
-winget install ngrok -s msstore
-```
-
-If that is not available, download the Windows executable from the [ngrok downloads page](https://ngrok.com/download/windows).
-
-**Mac (Terminal):**
-
-```bash
-brew install ngrok
-```
-
-If Homebrew is not installed, download the macOS executable from the [ngrok downloads page](https://ngrok.com/download/mac-os).
-
-### 6.3 Configure your authentication token
-
-This command works on both Windows and Mac. Replace `YOUR_AUTH_TOKEN` with the token from the dashboard:
-
-```bash
-ngrok config add-authtoken YOUR_AUTH_TOKEN
-```
-
-### 6.4 Start the tunnel
-
-Make sure the Node.js server is still running on port 3000. Open a second terminal. On Windows use PowerShell or Command Prompt. On Mac use Terminal. This command works on both:
-
-```bash
-ngrok http 3000
-```
-
-ngrok prints an HTTPS URL similar to:
+Go back to the OpenCode terminal from section 4 and refresh it:
 
 ```text
-https://example-123.ngrok-free.app
+/reload
 ```
 
-Your MCP endpoint is that URL plus `/mcp`:
+Then list the connected MCP servers:
 
 ```text
-https://example-123.ngrok-free.app/mcp
+/mcp
 ```
 
-Use the hostname ngrok printed for you. `example-123` is only a sample. Leave this terminal open. The ngrok URL forwards requests to your local Node.js application.
+You should see the ads analytics MCP.
 
-### 6.5 Test the public endpoint
+## 7. Ask questions in OpenCode
 
-Open the health URL in a browser. This works on both Windows and Mac:
+Stay in the same OpenCode terminal. The server from section 5 should still be running.
 
-```text
-https://example-123.ngrok-free.app/health
-```
+## Questions to ask the MCP
 
-Then use the MCP Inspector again with:
+The dataset covers 24–30 November 2026. It has five brands — Urban Threads, Glow Cosmetics, FitFuel, HomeNest, and TechNova — on Meta, Google, and TikTok. Spend and revenue are in INR.
 
-```text
-https://example-123.ngrok-free.app/mcp
-```
+Paste these into the same OpenCode session from section 7. Ask them in your own words. You do not need to name the tool. OpenCode should call one.
 
-This confirms that the MCP works through the public tunnel, not only on localhost.
+**List the brands**
 
-## 7. Test the remote MCP
+- Which brands can you look up, and which platforms does each one run on?
 
-Keep the section 5 server running and the section 6 ngrok tunnel open. Your MCP URL is the HTTPS address ngrok printed, plus `/mcp`:
+**Look up performance**
 
-```text
-https://example-123.ngrok-free.app/mcp
-```
+- How did FitFuel perform from 24 November 2026 to 30 November 2026? Include spend, revenue, and ROAS.
+- What was Glow Cosmetics' spend, clicks, and CPA on Meta that week?
+- How did the Urban Threads Search campaign perform?
 
-Open `http://localhost:4040` to confirm ngrok is receiving requests. Both options below are websites, so the steps are the same on Windows and Mac. This server does not need an auth header.
+**Compare brands**
 
-### 7.1 ChatGPT web
+- Which brand had the highest ROAS from 24 to 30 November 2026?
+- On TikTok, which brand had the lowest CPA?
+- Which brand spent the most on Google?
 
-Use this when your ChatGPT account can add a custom MCP server. On ChatGPT web, that is available for Business, Enterprise, and Edu workspaces, and Pro accounts can connect read-only tools. You do not need Developer Mode.
+**Compare platforms**
 
-1. Open [ChatGPT Plugins](https://chatgpt.com/plugins). Select **+**, then **Add custom MCP server**.
-2. Name it `Ads Analytics`. Under **Connection**, paste your ngrok MCP URL. Set authentication to **No authentication**.
-3. Review the warning, select **I understand and want to continue**, then **Create as a plugin**.
-4. Install the plugin. Start a new chat, type `@`, and select it.
-5. Send `Use the list_brands tool.` Confirm the tool call if ChatGPT asks. The reply should list the brands, and `http://localhost:4040` should show the request.
-
-### 7.2 Cloudflare AI Playground
-
-Use this when you cannot add a server in ChatGPT. Basic testing does not need a Cloudflare account or payment.
-
-1. Open [playground.ai.cloudflare.com](https://playground.ai.cloudflare.com) and start a chat. Choose a model that can call tools, such as `@cf/meta/llama-3.3-70b-instruct-fp8-fast`.
-2. In **Tools / MCP Servers**, paste the full ngrok MCP URL and click **Connect**. The status should turn active, and `list_brands`, `query_performance`, `compare_brands`, and `compare_platforms` should appear.
-3. Send `Use the list_brands tool.` The playground should show the tool call, and `http://localhost:4040` or your server terminal should show a `tools/call` request. The reply should include the tool result.
+- For FitFuel, which platform had the higher ROAS, Google or Meta?
+- Rank Meta, Google, and TikTok for TechNova by spend.
