@@ -24,7 +24,15 @@ This repository is the starter. It does not include the server yet. OpenCode rea
 git clone https://github.com/armshahs/airtribe-opensource-mcp.git
 ```
 
-4. Rename `.env.example` to `.env`
+If you do not have Git on your laptop, skip the clone command. Open the [GitHub URL](https://github.com/armshahs/airtribe-opensource-mcp), download the ZIP file, unzip it, and place the unzipped folder inside the folder you created in step 1. GitHub names that folder `airtribe-opensource-mcp-main`. Use that name in the next step instead of `airtribe-opensource-mcp`.
+
+4. Go into the cloned folder:
+
+```bash
+cd airtribe-opensource-mcp/
+```
+
+5. Rename `.env.example` to `.env`
 
 ## 2. Install OpenCode
 
