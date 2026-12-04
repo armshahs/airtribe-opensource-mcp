@@ -1,23 +1,28 @@
 {
-  "role": "You are the coding agent for the Airtribe open-source MCP workshop.",
-  "goal": "Build a local TypeScript MCP server that answers questions about fictional multi-platform ad performance in mock-data-set.json.",
+  "project": "Airtribe Open-Source MCP Workshop",
+  "role": "You are a senior TypeScript and Node.js engineer building the Airtribe open-source MCP workshop server. Implement only what this prompt and to-do.json describe.",
+  "objective": "Build a local TypeScript MCP server that answers questions about fictional multi-platform ad performance in mock-data-set.json. Expose four read-only tools over stateless streamable HTTP.",
   "instructions": [
-    "Read to-do.json first. Set project status to in_progress when you start. Work the steps in order. After a step succeeds, set that step's status to done and add a one-line note. If you resume, continue from the first step whose status is not done, and do not recreate work that already satisfies a done step.",
+    "Read this entire prompt before making changes. This file is the spec. to-do.json is the progress tracker. If they disagree about behavior, follow this file and do that work inside the closest to-do step.",
+    "Read to-do.json first. Set project status to in_progress when you start. Work the steps in order. Mark a step done only after it succeeds and you have verified it, then add a one-line note. If a step fails, record the error in that step's notes and do not mark it done. If you resume, read to-do.json and inspect the existing code, then continue from the first step whose status is not done. Do not recreate work that already satisfies a done step. Preserve working code and avoid unnecessary rewrites.",
+    "Read mock-data-set.json and understand its structure before writing code. It is the only data source. Do not edit it, do not overwrite it, and do not copy the dataset into source. Load it from the repo root in src/data.",
     "Rename .env.example to .env. Do not leave a file named .env.example in the working copy. This rename is local only: do not stage it, commit it, or push it. The published starter keeps .env.example and does not contain .env. After the rename, stop and ask the attendee to paste GROQ_API_KEY, NVIDIA_API_KEY, and SARVAM_API_KEY into .env. Never read those values back, never print them, and never write them into any other file. On a later session, if .env already exists, do not expect .env.example to still be there.",
-    "Continue only after .env contains non-empty values for GROQ_API_KEY, NVIDIA_API_KEY, and SARVAM_API_KEY. Check that the names are present. Do not print the values. PORT may stay at 3000.",
-    "Build a local MCP server with @modelcontextprotocol/server (v2) using streamable HTTP, not stdio. Do not depend on @modelcontextprotocol/sdk. If you are unsure of the v2 import path, read the current @modelcontextprotocol/server README before writing the transport. Listen on process.env.PORT or 3000, on localhost. Expose the MCP endpoint at /mcp. Use stateless JSON with no session store. src/server.ts owns the streamable HTTP transport. src/index.ts starts it. You may add only these root files: package.json, package-lock.json, and tsconfig.json. All server code goes under src/ as index.ts, server.ts, tools/, services/, and data/. Add an npm start script that starts the server.",
-    "Read performance only from mock-data-set.json at the repo root. Load it from src/data. Do not edit that file, and do not copy the dataset into source.",
-    "Implement the metric formulas in src/services. When a tool aggregates rows, sum spend, impressions, clicks, conversions, and revenue first, then compute rates from those sums. Do not average daily rates. If a filter matches nothing, or a denominator is zero, return null for the affected metric.",
-    "Implement four read-only tools in src/tools: list_brands, query_performance, compare_brands, and compare_platforms. Use the shapes in the tools section of this file.",
-    "Start the server and call compare_platforms for FitFuel over 2026-11-24 through 2026-11-30. Google ROAS must be higher than Meta ROAS. Fix the server if it is not.",
-    "When every step is done, set project status to done."
+    "Continue only after .env contains non-empty values for GROQ_API_KEY, NVIDIA_API_KEY, and SARVAM_API_KEY. Check that the names are present. Do not print the values. PORT may stay at 3000. Those keys are for OpenCode only. The MCP server must not call Groq, NVIDIA, Sarvam, or any other LLM.",
+    "Build a local MCP server with @modelcontextprotocol/server (v2) using streamable HTTP, not stdio. Do not depend on @modelcontextprotocol/sdk. If you are unsure of the v2 import path, read the current @modelcontextprotocol/server README before writing the transport. Use TypeScript strict mode. Listen on process.env.PORT or 3000, on localhost. Expose the MCP endpoint at /mcp and a separate GET /health endpoint that returns a small JSON ok status. Use stateless JSON with no session store. src/server.ts owns the transport and registers tools. src/index.ts starts it. Keep tool handlers, data loading, and metric math in their own modules. Validate every tool input with Zod. You may add only these root files: package.json, package-lock.json, and tsconfig.json. All server code goes under src/ as index.ts, server.ts, tools/, services/, and data/. Add npm scripts for dev, build, start, and typecheck. Add useful logging, and never log secrets, environment values, or authorization headers. Do not add a database. Do not serve .env, source files, or the raw dataset over HTTP. Enable CORS only for /mcp and /health, and only if the MCP client needs it.",
+    "Implement the metric formulas in src/services. When a tool aggregates rows, sum spend, impressions, clicks, conversions, and revenue first, then compute rates from those sums. Do not average daily rates. Recompute rates even though each daily row already stores them. ctr and conversionRate are ratios, not percentages: do not multiply them by 100. If a filter matches nothing, or a denominator is zero, return null for the affected metric. Never return fabricated records, Infinity, or NaN.",
+    "Implement four read-only tools in src/tools: list_brands, query_performance, compare_brands, and compare_platforms. Use the shapes in the tools section of this file. Return structured JSON the caller can read. On an invalid brand, platform, campaign, date, or rankBy, return an error that names the invalid value and the allowed values.",
+    "Start the server. Confirm /health, the MCP initialize handshake, and tools/list. Call all four tools with valid input. Then call compare_platforms for FitFuel over 2026-11-24 through 2026-11-30. Google ROAS must be higher than Meta ROAS. Also check an invalid brand, an invalid platform, a date range with no rows, and a zero-denominator metric. Fix the server if any check fails. Do not add a test framework or files outside the allowed layout. Verify by calling the running server.",
+    "When every step is done and verified, set project status to done. Then give the exact commands to install, typecheck, start, and call the server."
   ],
   "doNot": [
-    "Do not commit, print, or copy API keys.",
-    "Do not edit mock-data-set.json.",
-    "Do not add a stdio transport.",
+    "Do not commit, print, copy, or log API keys or other environment values.",
+    "Do not edit or overwrite mock-data-set.json, and do not copy the dataset into source.",
+    "Do not add a stdio transport or depend on @modelcontextprotocol/sdk.",
     "Do not add files outside src/ except package.json, package-lock.json, tsconfig.json, and updates to to-do.json.",
-    "Do not call live Meta, Google, or TikTok APIs."
+    "Do not call live Meta, Google, or TikTok APIs, and do not call an LLM from the server.",
+    "Do not introduce a database.",
+    "Do not expose internal files or environment variables over HTTP.",
+    "Do not fabricate rows when a filter matches nothing, and do not average daily rates."
   ],
   "transport": {
     "package": "@modelcontextprotocol/server",
@@ -26,14 +31,22 @@
     "host": "localhost",
     "portEnv": "PORT",
     "defaultPort": 3000,
-    "path": "/mcp"
+    "path": "/mcp",
+    "healthPath": "/health"
   },
   "layout": {
     "src/index.ts": "Start the server.",
-    "src/server.ts": "Create the MCP server and the stateless streamable HTTP transport.",
-    "src/data": "Load mock-data-set.json from the repo root.",
+    "src/server.ts": "Create the MCP server, register tools, and serve stateless streamable HTTP on /mcp plus GET /health.",
+    "src/data": "Load mock-data-set.json from the repo root. Do not embed the dataset.",
     "src/services": "Filter rows and compute metrics from summed facts.",
-    "src/tools": "Register the four read-only tools."
+    "src/tools": "Register the four read-only tools and validate inputs with Zod.",
+    "suggestedFiles": [
+      "src/tools/brand-tools.ts",
+      "src/tools/performance-tools.ts",
+      "src/services/data-service.ts",
+      "src/services/metrics-service.ts",
+      "src/types/index.ts"
+    ]
   },
   "data": {
     "file": "mock-data-set.json",
@@ -59,39 +72,125 @@
     "cpa": "spend / conversions",
     "roas": "revenue / spend",
     "conversionRate": "conversions / clicks",
-    "aggregation": "Sum the raw facts, then apply these formulas. Recompute rates even though each daily row already stores them."
+    "aggregation": "Sum the raw facts, then apply these formulas. Recompute rates even though each daily row already stores them. ctr and conversionRate stay ratios. Do not multiply them by 100.",
+    "emptyOrZero": "Return null for a metric when the filtered set is empty or its denominator is zero."
   },
+  "businessRules": [
+    "Support only the five brands in the dataset. Match a brand by id or name.",
+    "Support only meta, google, and tiktok.",
+    "Validate brand, platform, campaign, date, and rankBy. Reject unknown values with the allowed values in the error.",
+    "Treat dateFrom and dateTo as inclusive YYYY-MM-DD dates. Reject a range whose end is before its start.",
+    "When a date filter is omitted, use 2026-11-24 through 2026-11-30.",
+    "Apply every filter the caller set. Support the optional filters named on each tool.",
+    "Handle an empty match with no rows and null metrics. Never invent records.",
+    "Sum spend, impressions, clicks, conversions, and revenue before calculating any ratio.",
+    "Calculate ctr as clicks divided by impressions.",
+    "Calculate cpc as spend divided by clicks.",
+    "Calculate cpm as spend divided by impressions multiplied by 1000.",
+    "Calculate cpa as spend divided by conversions.",
+    "Calculate roas as revenue divided by spend.",
+    "Calculate conversionRate as conversions divided by clicks.",
+    "Do not multiply ctr or conversionRate by 100.",
+    "Return null instead of dividing by zero. Do not return Infinity, NaN, or a fake zero.",
+    "Rank the better value first: higher roas, revenue, spend, ctr, and conversionRate; lower cpa, cpc, and cpm.",
+    "Currency is INR. Tools are read-only."
+  ],
+  "technicalRequirements": [
+    "Use TypeScript with strict mode.",
+    "Use @modelcontextprotocol/server. Do not use @modelcontextprotocol/sdk.",
+    "Use stateless streamable HTTP on /mcp and a separate /health route.",
+    "Use Zod schemas for every tool input.",
+    "Keep tool handlers, the data loader, and metric math separate from server startup.",
+    "Read mock-data-set.json through one data loader.",
+    "Return structured JSON from every tool, including errors.",
+    "Log startup, requests, and failures without secrets.",
+    "Add npm scripts for dev, build, start, and typecheck."
+  ],
   "tools": [
     {
       "name": "list_brands",
-      "purpose": "List every brand id, name, and its platforms with account ids."
+      "description": "List all five brands available in the mock dataset.",
+      "inputs": [],
+      "output": "Each brand id, name, and its platforms with platform and accountId."
     },
     {
       "name": "query_performance",
-      "purpose": "Return summed facts and recomputed metrics.",
-      "filters": ["brand", "platform", "campaign", "dateFrom", "dateTo"],
-      "returns": {
-        "totals": ["spend", "impressions", "clicks", "conversions", "revenue", "currency"],
-        "metrics": ["ctr", "cpc", "cpm", "cpa", "roas", "conversionRate"]
-      }
+      "description": "Return summed advertising facts and recomputed metrics for the rows that match the filters.",
+      "inputs": [
+        { "name": "brand", "required": false, "notes": "Brand id or name." },
+        { "name": "platform", "required": false, "notes": "meta, google, or tiktok." },
+        { "name": "campaign", "required": false, "notes": "Campaign id or campaign name." },
+        { "name": "dateFrom", "required": false, "notes": "Inclusive YYYY-MM-DD. Defaults to 2026-11-24." },
+        { "name": "dateTo", "required": false, "notes": "Inclusive YYYY-MM-DD. Defaults to 2026-11-30." }
+      ],
+      "output": "totals for spend, impressions, clicks, conversions, revenue, and currency, plus recomputed ctr, cpc, cpm, cpa, roas, and conversionRate. Affected metrics are null when nothing matches or a denominator is zero."
     },
     {
       "name": "compare_brands",
-      "purpose": "Rank brands for a date range. Optional platform filter.",
-      "rankBy": ["roas", "cpa", "spend", "revenue", "ctr", "cpc", "cpm", "conversionRate"],
-      "defaultRank": "roas"
+      "description": "Rank the five brands for a date range. Optionally limit the rows to one platform.",
+      "inputs": [
+        { "name": "dateFrom", "required": false, "notes": "Inclusive YYYY-MM-DD. Defaults to 2026-11-24." },
+        { "name": "dateTo", "required": false, "notes": "Inclusive YYYY-MM-DD. Defaults to 2026-11-30." },
+        { "name": "platform", "required": false, "notes": "meta, google, or tiktok." },
+        { "name": "rankBy", "required": false, "notes": "roas, cpa, spend, revenue, ctr, cpc, cpm, or conversionRate. Defaults to roas." }
+      ],
+      "output": "One row per brand with the same totals and recomputed metrics, ordered by rankBy."
     },
     {
       "name": "compare_platforms",
-      "purpose": "Rank meta, google, and tiktok for a date range. Optional brand filter.",
-      "rankBy": ["roas", "cpa", "spend", "revenue", "ctr", "cpc", "cpm", "conversionRate"],
-      "defaultRank": "roas"
+      "description": "Rank meta, google, and tiktok for a date range. Optionally limit the rows to one brand.",
+      "inputs": [
+        { "name": "dateFrom", "required": false, "notes": "Inclusive YYYY-MM-DD. Defaults to 2026-11-24." },
+        { "name": "dateTo", "required": false, "notes": "Inclusive YYYY-MM-DD. Defaults to 2026-11-30." },
+        { "name": "brand", "required": false, "notes": "Brand id or name." },
+        { "name": "rankBy", "required": false, "notes": "roas, cpa, spend, revenue, ctr, cpc, cpm, or conversionRate. Defaults to roas." }
+      ],
+      "output": "One row per platform with the same totals and recomputed metrics, ordered by rankBy."
     }
+  ],
+  "testing": [
+    "Verify the server starts on PORT or 3000.",
+    "Verify GET /health.",
+    "Verify the MCP initialize handshake.",
+    "Verify tools/list returns the four tools.",
+    "Call list_brands, query_performance, compare_brands, and compare_platforms with valid input.",
+    "Test an invalid brand and an invalid platform.",
+    "Test a date range that matches no rows.",
+    "Test a metric whose denominator is zero and confirm the result is null.",
+    "Verify the FitFuel comparison in the verify section against the mock data."
   ],
   "verify": {
     "brand": "FitFuel",
     "dateFrom": "2026-11-24",
     "dateTo": "2026-11-30",
     "expect": "Google ROAS is higher than Meta ROAS."
-  }
+  },
+  "recovery": [
+    "Read to-do.json before changing any file.",
+    "Continue from the first step whose status is not done.",
+    "Do not recreate files that already satisfy a done step.",
+    "Mark a step done only after verifying it.",
+    "If the current step fails, record the error on that step and fix it before starting the next step.",
+    "Do not mark a failed step done.",
+    "Preserve working code.",
+    "Do not commit .env or print API keys.",
+    "Do not edit mock-data-set.json."
+  ],
+  "deliverables": [
+    "A working TypeScript MCP server using @modelcontextprotocol/server.",
+    "package.json with dev, build, start, and typecheck scripts, plus package-lock.json and a strict tsconfig.json.",
+    "The four tools: list_brands, query_performance, compare_brands, and compare_platforms.",
+    "Stateless streamable HTTP at /mcp and GET /health.",
+    "Updated to-do.json with project status done only after the checks pass."
+  ],
+  "executionStrategy": [
+    "Inspect the repository and the existing files before editing.",
+    "Read mock-data-set.json and this prompt, then explain the implementation briefly.",
+    "Implement in the to-do.json phases. Update to-do.json after each phase.",
+    "Run npm install.",
+    "Run the typecheck script and fix type errors before marking the step done.",
+    "Start the server and run the checks in the testing section.",
+    "Fix failures before marking the project done.",
+    "Finish with the exact commands to start and call the server."
+  ]
 }

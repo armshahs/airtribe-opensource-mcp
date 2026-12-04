@@ -1,23 +1,44 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "groq/openai/gpt-oss-120b",
+  "model": "groq/llama-3.3-70b-versatile",
   "providers": {
     "groq": {
+      "name": "Groq",
       "env": ["GROQ_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-        "apiKey": "{env:GROQ_API_KEY}"
+        "baseURL": "https://api.groq.com/openai/v1"
+      },
+      "models": {
+        "llama-3.3-70b-versatile": {
+          "name": "Llama 3.3 70B"
+        }
       }
     },
     "nvidia": {
+      "name": "NVIDIA NIM",
       "env": ["NVIDIA_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-        "apiKey": "{env:NVIDIA_API_KEY}"
+        "baseURL": "https://integrate.api.nvidia.com/v1"
+      },
+      "models": {
+        "YOUR_NVIDIA_MODEL_ID": {
+          "name": "NVIDIA Selected Model"
+        }
       }
     },
     "sarvam": {
+      "name": "Sarvam Token Factory",
       "env": ["SARVAM_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-        "apiKey": "{env:SARVAM_API_KEY}"
+        "baseURL": "https://api.sarvam.ai/v2"
+      },
+      "models": {
+        "glm5.3": {
+          "name": "Sarvam GLM 5.3"
+        }
       }
     }
   }
