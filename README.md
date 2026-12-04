@@ -4,6 +4,8 @@ In this workshop you use [OpenCode](https://opencode.ai) and a free open-source 
 
 This repository is the starter. It does not include the server yet. OpenCode reads `prompt.json` and creates the server under `src/`.
 
+Video tutorials: [Open in Google Drive](https://drive.google.com/drive/folders/1ish_aCpQAz_uboDvCOAuL_5wLzblrMaK?usp=sharing)
+
 ## Workshop steps
 
 1. Clone your GitHub repository.
