@@ -1,6 +1,6 @@
 # Build a Remote MCP Server with Open-Source Models
 
-In this workshop you use [OpenCode](https://opencode.ai) and hosted open-source models from Groq, NVIDIA, and Sarvam to build an MCP server, run it on your machine, expose it with ngrok, and connect it to ChatGPT.
+In this workshop you use [OpenCode](https://opencode.ai) and hosted open-source models from Groq, NVIDIA, and Sarvam to build an MCP server, run it on your machine, expose it with ngrok, and test it in ChatGPT or the Cloudflare AI Playground.
 
 This repository is the starter. It does not include the server yet. OpenCode reads `prompt.json` and creates the server under `src/`.
 
@@ -12,7 +12,7 @@ This repository is the starter. It does not include the server yet. OpenCode rea
 4. Run the AI implementation.
 5. Run the MCP server locally.
 6. Expose the server through ngrok.
-7. Connect the remote MCP to ChatGPT and test it.
+7. Test the remote MCP in ChatGPT or the Cloudflare AI Playground.
 
 ## 1. Clone your GitHub repository
 
@@ -332,4 +332,100 @@ This confirms that the HTTP server is running. It does not yet prove that an MCP
 
 ## 6. Expose the server through ngrok
 
-## 7. Connect the remote MCP to ChatGPT and test it
+Keep the server from section 5 running on port 3000. ngrok gives that local server a public HTTPS address.
+
+### Step 1: Create an ngrok account
+
+Sign up at [ngrok](https://ngrok.com) and copy your authentication token from the [dashboard](https://dashboard.ngrok.com/get-started/your-authtoken). The site is the same on Windows and Mac.
+
+### Step 2: Install ngrok
+
+**Windows (PowerShell):**
+
+```powershell
+winget install ngrok -s msstore
+```
+
+If that is not available, download the Windows executable from the [ngrok downloads page](https://ngrok.com/download/windows).
+
+**Mac (Terminal):**
+
+```bash
+brew install ngrok
+```
+
+If Homebrew is not installed, download the macOS executable from the [ngrok downloads page](https://ngrok.com/download/mac-os).
+
+### Step 3: Configure your authentication token
+
+This command works on both Windows and Mac. Replace `YOUR_AUTH_TOKEN` with the token from the dashboard:
+
+```bash
+ngrok config add-authtoken YOUR_AUTH_TOKEN
+```
+
+### Step 4: Start the tunnel
+
+Make sure the Node.js server is still running on port 3000. Open a second terminal. On Windows use PowerShell or Command Prompt. On Mac use Terminal. This command works on both:
+
+```bash
+ngrok http 3000
+```
+
+ngrok prints an HTTPS URL similar to:
+
+```text
+https://example-123.ngrok-free.app
+```
+
+Your MCP endpoint is that URL plus `/mcp`:
+
+```text
+https://example-123.ngrok-free.app/mcp
+```
+
+Use the hostname ngrok printed for you. `example-123` is only a sample. Leave this terminal open. The ngrok URL forwards requests to your local Node.js application.
+
+### Step 5: Test the public endpoint
+
+Open the health URL in a browser. This works on both Windows and Mac:
+
+```text
+https://example-123.ngrok-free.app/health
+```
+
+Then use the MCP Inspector again with:
+
+```text
+https://example-123.ngrok-free.app/mcp
+```
+
+This confirms that the MCP works through the public tunnel, not only on localhost.
+
+## 7. Test the remote MCP
+
+Keep the section 5 server running and the section 6 ngrok tunnel open. Your MCP URL is the HTTPS address ngrok printed, plus `/mcp`:
+
+```text
+https://example-123.ngrok-free.app/mcp
+```
+
+Open `http://localhost:4040` to confirm ngrok is receiving requests. Both options below are websites, so the steps are the same on Windows and Mac. This server does not need an auth header.
+
+### Option 1: ChatGPT web
+
+Use this when your ChatGPT account can add a custom MCP server. On ChatGPT web, that is available for Business, Enterprise, and Edu workspaces, and Pro accounts can connect read-only tools. You do not need Developer Mode.
+
+1. Open [ChatGPT Plugins](https://chatgpt.com/plugins). Select **+**, then **Add custom MCP server**.
+2. Name it `Ads Analytics`. Under **Connection**, paste your ngrok MCP URL. Set authentication to **No authentication**.
+3. Review the warning, select **I understand and want to continue**, then **Create as a plugin**.
+4. Install the plugin. Start a new chat, type `@`, and select it.
+5. Send `Use the list_brands tool.` Confirm the tool call if ChatGPT asks. The reply should list the brands, and `http://localhost:4040` should show the request.
+
+### Option 2: Cloudflare AI Playground
+
+Use this when you cannot add a server in ChatGPT. Basic testing does not need a Cloudflare account or payment.
+
+1. Open [playground.ai.cloudflare.com](https://playground.ai.cloudflare.com) and start a chat. Choose a model that can call tools, such as `@cf/meta/llama-3.3-70b-instruct-fp8-fast`.
+2. In **Tools / MCP Servers**, paste the full ngrok MCP URL and click **Connect**. The status should turn active, and `list_brands`, `query_performance`, `compare_brands`, and `compare_platforms` should appear.
+3. Send `Use the list_brands tool.` The playground should show the tool call, and `http://localhost:4040` or your server terminal should show a `tools/call` request. The reply should include the tool result.
