@@ -1,0 +1,56 @@
+{
+  "project": "airtribe-opensource-mcp",
+  "status": "not_started",
+  "steps": [
+    {
+      "id": "rename-env",
+      "title": "Rename .env.example to .env",
+      "status": "pending",
+      "notes": "Rename only in this working copy. Then stop and ask the attendee to paste the Groq, NVIDIA, and Sarvam keys. Do not print or commit key values."
+    },
+    {
+      "id": "confirm-keys",
+      "title": "Confirm .env has the three API keys",
+      "status": "pending",
+      "notes": "Continue only when GROQ_API_KEY, NVIDIA_API_KEY, and SARVAM_API_KEY are non-empty. Do not print the values."
+    },
+    {
+      "id": "scaffold-server",
+      "title": "Scaffold the streamable HTTP MCP server",
+      "status": "pending",
+      "notes": "Add package.json, package-lock.json, and tsconfig.json. Create src/index.ts and src/server.ts. Listen on PORT or 3000. Expose /mcp with stateless streamable HTTP."
+    },
+    {
+      "id": "load-data",
+      "title": "Load mock-data-set.json",
+      "status": "pending",
+      "notes": "Read the dataset from the repo root in src/data. Do not copy or edit it."
+    },
+    {
+      "id": "implement-metrics",
+      "title": "Implement metric formulas",
+      "status": "pending",
+      "notes": "Put formulas in src/services. Sum raw facts first, then compute rates. Return null when a denominator is zero or a filter matches nothing."
+    },
+    {
+      "id": "implement-tools",
+      "title": "Implement the four read-only tools",
+      "status": "pending",
+      "notes": "list_brands, query_performance, compare_brands, and compare_platforms in src/tools."
+    },
+    {
+      "id": "verify-server",
+      "title": "Run the server and check one comparison",
+      "status": "pending",
+      "notes": "Start the server. For 2026-11-24 through 2026-11-30, FitFuel Google ROAS is higher than FitFuel Meta ROAS."
+    }
+  ],
+  "recovery": [
+    "Read to-do.json before changing any file.",
+    "Continue from the first step whose status is not done.",
+    "Do not recreate files that already satisfy a done step.",
+    "Do not commit .env or print API keys.",
+    "Do not edit mock-data-set.json.",
+    "If the current step fails, fix it before starting the next step."
+  ]
+}

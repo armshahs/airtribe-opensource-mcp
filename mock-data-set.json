@@ -1,0 +1,3737 @@
+{
+  "currency": "INR",
+  "dateRange": {
+    "from": "2026-11-24",
+    "to": "2026-11-30"
+  },
+  "formulas": {
+    "ctr": "clicks / impressions",
+    "cpc": "spend / clicks",
+    "cpm": "spend / impressions * 1000",
+    "cpa": "spend / conversions",
+    "roas": "revenue / spend",
+    "conversionRate": "conversions / clicks"
+  },
+  "brands": [
+    {
+      "id": "urban-threads",
+      "name": "Urban Threads",
+      "platforms": [
+        {
+          "platform": "meta",
+          "accountId": "act_88421001",
+          "campaigns": [
+            {
+              "campaignId": "cmp_ut_meta_prospecting",
+              "campaignName": "Urban Threads - Prospecting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_ut_meta_prospecting",
+                "name": "Lookalike 1%"
+              },
+              "ad": {
+                "adId": "ad_ut_meta_prospecting",
+                "adName": "Summer Drop - Video"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 2560,
+                  "impressions": 32000,
+                  "clicks": 640,
+                  "conversions": 32,
+                  "revenue": 11520,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 4,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 3200,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 14400,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 4,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 3840,
+                  "impressions": 48000,
+                  "clicks": 960,
+                  "conversions": 48,
+                  "revenue": 17280,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 4,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1920,
+                  "impressions": 24000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 8640,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 4,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 4480,
+                  "impressions": 56000,
+                  "clicks": 1120,
+                  "conversions": 56,
+                  "revenue": 20160,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 4,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 5120,
+                  "impressions": 64000,
+                  "clicks": 1280,
+                  "conversions": 64,
+                  "revenue": 23040,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 4,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 3200,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 14400,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 4,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_ut_meta_retargeting",
+              "campaignName": "Urban Threads - Retargeting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_ut_meta_retargeting",
+                "name": "Site visitors 30 days"
+              },
+              "ad": {
+                "adId": "ad_ut_meta_retargeting",
+                "adName": "Cart Reminder - Carousel"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 1600,
+                  "impressions": 16000,
+                  "clicks": 640,
+                  "conversions": 64,
+                  "revenue": 9600,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 25,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 2000,
+                  "impressions": 20000,
+                  "clicks": 800,
+                  "conversions": 80,
+                  "revenue": 12000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 25,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 2400,
+                  "impressions": 24000,
+                  "clicks": 960,
+                  "conversions": 96,
+                  "revenue": 14400,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 25,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1200,
+                  "impressions": 12000,
+                  "clicks": 480,
+                  "conversions": 48,
+                  "revenue": 7200,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 25,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 2800,
+                  "impressions": 28000,
+                  "clicks": 1120,
+                  "conversions": 112,
+                  "revenue": 16800,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 25,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 3200,
+                  "impressions": 32000,
+                  "clicks": 1280,
+                  "conversions": 128,
+                  "revenue": 19200,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 25,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 2000,
+                  "impressions": 20000,
+                  "clicks": 800,
+                  "conversions": 80,
+                  "revenue": 12000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 25,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platform": "google",
+          "accountId": "482-110-2201",
+          "campaigns": [
+            {
+              "campaignId": "cmp_ut_google_search",
+              "campaignName": "Urban Threads - Search",
+              "adGroup": {
+                "kind": "ad_group",
+                "id": "ag_ut_google_search",
+                "name": "Brand keywords"
+              },
+              "ad": {
+                "adId": "ad_ut_google_search",
+                "adName": "Brand Search - Text"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 3200,
+                  "impressions": 16000,
+                  "clicks": 400,
+                  "conversions": 16,
+                  "revenue": 8000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 8,
+                  "cpm": 200,
+                  "cpa": 200,
+                  "roas": 2.5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 4000,
+                  "impressions": 20000,
+                  "clicks": 500,
+                  "conversions": 20,
+                  "revenue": 10000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 8,
+                  "cpm": 200,
+                  "cpa": 200,
+                  "roas": 2.5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 4800,
+                  "impressions": 24000,
+                  "clicks": 600,
+                  "conversions": 24,
+                  "revenue": 12000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 8,
+                  "cpm": 200,
+                  "cpa": 200,
+                  "roas": 2.5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 2400,
+                  "impressions": 12000,
+                  "clicks": 300,
+                  "conversions": 12,
+                  "revenue": 6000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 8,
+                  "cpm": 200,
+                  "cpa": 200,
+                  "roas": 2.5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 5600,
+                  "impressions": 28000,
+                  "clicks": 700,
+                  "conversions": 28,
+                  "revenue": 14000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 8,
+                  "cpm": 200,
+                  "cpa": 200,
+                  "roas": 2.5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 6400,
+                  "impressions": 32000,
+                  "clicks": 800,
+                  "conversions": 32,
+                  "revenue": 16000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 8,
+                  "cpm": 200,
+                  "cpa": 200,
+                  "roas": 2.5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 4000,
+                  "impressions": 20000,
+                  "clicks": 500,
+                  "conversions": 20,
+                  "revenue": 10000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 8,
+                  "cpm": 200,
+                  "cpa": 200,
+                  "roas": 2.5,
+                  "conversionRate": 0.04
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_ut_google_pmax",
+              "campaignName": "Urban Threads - Performance Max",
+              "adGroup": {
+                "kind": "ad_group",
+                "id": "ag_ut_google_pmax",
+                "name": "All products"
+              },
+              "ad": {
+                "adId": "ad_ut_google_pmax",
+                "adName": "Catalog - Feed"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 3840,
+                  "impressions": 32000,
+                  "clicks": 640,
+                  "conversions": 32,
+                  "revenue": 11520,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 6,
+                  "cpm": 120,
+                  "cpa": 120,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 4800,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 14400,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 6,
+                  "cpm": 120,
+                  "cpa": 120,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 5760,
+                  "impressions": 48000,
+                  "clicks": 960,
+                  "conversions": 48,
+                  "revenue": 17280,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 6,
+                  "cpm": 120,
+                  "cpa": 120,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 2880,
+                  "impressions": 24000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 8640,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 6,
+                  "cpm": 120,
+                  "cpa": 120,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 6720,
+                  "impressions": 56000,
+                  "clicks": 1120,
+                  "conversions": 56,
+                  "revenue": 20160,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 6,
+                  "cpm": 120,
+                  "cpa": 120,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 7680,
+                  "impressions": 64000,
+                  "clicks": 1280,
+                  "conversions": 64,
+                  "revenue": 23040,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 6,
+                  "cpm": 120,
+                  "cpa": 120,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 4800,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 14400,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 6,
+                  "cpm": 120,
+                  "cpa": 120,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platform": "tiktok",
+          "accountId": "7123456789012345001",
+          "campaigns": [
+            {
+              "campaignId": "cmp_ut_tiktok_prospecting",
+              "campaignName": "Urban Threads - Prospecting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_ut_tiktok_prospecting",
+                "name": "Broad 18-34"
+              },
+              "ad": {
+                "adId": "ad_ut_tiktok_prospecting",
+                "adName": "Street Style - Spark"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 2560,
+                  "impressions": 32000,
+                  "clicks": 1280,
+                  "conversions": 32,
+                  "revenue": 8960,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 3.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 3200,
+                  "impressions": 40000,
+                  "clicks": 1600,
+                  "conversions": 40,
+                  "revenue": 11200,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 3.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 3840,
+                  "impressions": 48000,
+                  "clicks": 1920,
+                  "conversions": 48,
+                  "revenue": 13440,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 3.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1920,
+                  "impressions": 24000,
+                  "clicks": 960,
+                  "conversions": 24,
+                  "revenue": 6720,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 3.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 4480,
+                  "impressions": 56000,
+                  "clicks": 2240,
+                  "conversions": 56,
+                  "revenue": 15680,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 3.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 5120,
+                  "impressions": 64000,
+                  "clicks": 2560,
+                  "conversions": 64,
+                  "revenue": 17920,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 3.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 3200,
+                  "impressions": 40000,
+                  "clicks": 1600,
+                  "conversions": 40,
+                  "revenue": 11200,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2,
+                  "cpm": 80,
+                  "cpa": 80,
+                  "roas": 3.5,
+                  "conversionRate": 0.025
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_ut_tiktok_retargeting",
+              "campaignName": "Urban Threads - Retargeting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_ut_tiktok_retargeting",
+                "name": "Video viewers"
+              },
+              "ad": {
+                "adId": "ad_ut_tiktok_retargeting",
+                "adName": "Drop Reminder - Spark"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 1920,
+                  "impressions": 16000,
+                  "clicks": 640,
+                  "conversions": 32,
+                  "revenue": 9600,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 60,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 2400,
+                  "impressions": 20000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 12000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 60,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 2880,
+                  "impressions": 24000,
+                  "clicks": 960,
+                  "conversions": 48,
+                  "revenue": 14400,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 60,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1440,
+                  "impressions": 12000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 7200,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 60,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 3360,
+                  "impressions": 28000,
+                  "clicks": 1120,
+                  "conversions": 56,
+                  "revenue": 16800,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 60,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 3840,
+                  "impressions": 32000,
+                  "clicks": 1280,
+                  "conversions": 64,
+                  "revenue": 19200,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 60,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 2400,
+                  "impressions": 20000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 12000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 60,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glow-cosmetics",
+      "name": "Glow Cosmetics",
+      "platforms": [
+        {
+          "platform": "meta",
+          "accountId": "act_88421002",
+          "campaigns": [
+            {
+              "campaignId": "cmp_gc_meta_prospecting",
+              "campaignName": "Glow Cosmetics - Prospecting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_gc_meta_prospecting",
+                "name": "Interest beauty"
+              },
+              "ad": {
+                "adId": "ad_gc_meta_prospecting",
+                "adName": "Serum Launch - Video"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 4000,
+                  "impressions": 32000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 20000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 5,
+                  "cpm": 125,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 5000,
+                  "impressions": 40000,
+                  "clicks": 1000,
+                  "conversions": 50,
+                  "revenue": 25000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 5,
+                  "cpm": 125,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 6000,
+                  "impressions": 48000,
+                  "clicks": 1200,
+                  "conversions": 60,
+                  "revenue": 30000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 5,
+                  "cpm": 125,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 3000,
+                  "impressions": 24000,
+                  "clicks": 600,
+                  "conversions": 30,
+                  "revenue": 15000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 5,
+                  "cpm": 125,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 7000,
+                  "impressions": 56000,
+                  "clicks": 1400,
+                  "conversions": 70,
+                  "revenue": 35000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 5,
+                  "cpm": 125,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 8000,
+                  "impressions": 64000,
+                  "clicks": 1600,
+                  "conversions": 80,
+                  "revenue": 40000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 5,
+                  "cpm": 125,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 5000,
+                  "impressions": 40000,
+                  "clicks": 1000,
+                  "conversions": 50,
+                  "revenue": 25000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 5,
+                  "cpm": 125,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_gc_meta_retargeting",
+              "campaignName": "Glow Cosmetics - Retargeting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_gc_meta_retargeting",
+                "name": "Add to cart 14 days"
+              },
+              "ad": {
+                "adId": "ad_gc_meta_retargeting",
+                "adName": "Shade Match - Carousel"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 1920,
+                  "impressions": 16000,
+                  "clicks": 640,
+                  "conversions": 64,
+                  "revenue": 11520,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 30,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 2400,
+                  "impressions": 20000,
+                  "clicks": 800,
+                  "conversions": 80,
+                  "revenue": 14400,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 30,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 2880,
+                  "impressions": 24000,
+                  "clicks": 960,
+                  "conversions": 96,
+                  "revenue": 17280,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 30,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1440,
+                  "impressions": 12000,
+                  "clicks": 480,
+                  "conversions": 48,
+                  "revenue": 8640,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 30,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 3360,
+                  "impressions": 28000,
+                  "clicks": 1120,
+                  "conversions": 112,
+                  "revenue": 20160,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 30,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 3840,
+                  "impressions": 32000,
+                  "clicks": 1280,
+                  "conversions": 128,
+                  "revenue": 23040,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 30,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 2400,
+                  "impressions": 20000,
+                  "clicks": 800,
+                  "conversions": 80,
+                  "revenue": 14400,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 3,
+                  "cpm": 120,
+                  "cpa": 30,
+                  "roas": 6,
+                  "conversionRate": 0.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platform": "google",
+          "accountId": "482-110-2202",
+          "campaigns": [
+            {
+              "campaignId": "cmp_gc_google_search",
+              "campaignName": "Glow Cosmetics - Search",
+              "adGroup": {
+                "kind": "ad_group",
+                "id": "ag_gc_google_search",
+                "name": "Nonbrand skincare"
+              },
+              "ad": {
+                "adId": "ad_gc_google_search",
+                "adName": "Serum Search - Text"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 2880,
+                  "impressions": 16000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 12960,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 3600,
+                  "impressions": 20000,
+                  "clicks": 600,
+                  "conversions": 30,
+                  "revenue": 16200,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 4320,
+                  "impressions": 24000,
+                  "clicks": 720,
+                  "conversions": 36,
+                  "revenue": 19440,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 2160,
+                  "impressions": 12000,
+                  "clicks": 360,
+                  "conversions": 18,
+                  "revenue": 9720,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 5040,
+                  "impressions": 28000,
+                  "clicks": 840,
+                  "conversions": 42,
+                  "revenue": 22680,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 5760,
+                  "impressions": 32000,
+                  "clicks": 960,
+                  "conversions": 48,
+                  "revenue": 25920,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 3600,
+                  "impressions": 20000,
+                  "clicks": 600,
+                  "conversions": 30,
+                  "revenue": 16200,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_gc_google_pmax",
+              "campaignName": "Glow Cosmetics - Performance Max",
+              "adGroup": {
+                "kind": "ad_group",
+                "id": "ag_gc_google_pmax",
+                "name": "Catalog"
+              },
+              "ad": {
+                "adId": "ad_gc_google_pmax",
+                "adName": "Glow Catalog - Feed"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 3200,
+                  "impressions": 32000,
+                  "clicks": 640,
+                  "conversions": 32,
+                  "revenue": 12800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 4000,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 16000,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 4800,
+                  "impressions": 48000,
+                  "clicks": 960,
+                  "conversions": 48,
+                  "revenue": 19200,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 2400,
+                  "impressions": 24000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 9600,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 5600,
+                  "impressions": 56000,
+                  "clicks": 1120,
+                  "conversions": 56,
+                  "revenue": 22400,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 6400,
+                  "impressions": 64000,
+                  "clicks": 1280,
+                  "conversions": 64,
+                  "revenue": 25600,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 4000,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 16000,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platform": "tiktok",
+          "accountId": "7123456789012345002",
+          "campaigns": [
+            {
+              "campaignId": "cmp_gc_tiktok_prospecting",
+              "campaignName": "Glow Cosmetics - Prospecting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_gc_tiktok_prospecting",
+                "name": "Creators beauty"
+              },
+              "ad": {
+                "adId": "ad_gc_tiktok_prospecting",
+                "adName": "Get Ready - Spark"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 1920,
+                  "impressions": 32000,
+                  "clicks": 1280,
+                  "conversions": 32,
+                  "revenue": 3840,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 1.5,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 2400,
+                  "impressions": 40000,
+                  "clicks": 1600,
+                  "conversions": 40,
+                  "revenue": 4800,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 1.5,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 2880,
+                  "impressions": 48000,
+                  "clicks": 1920,
+                  "conversions": 48,
+                  "revenue": 5760,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 1.5,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1440,
+                  "impressions": 24000,
+                  "clicks": 960,
+                  "conversions": 24,
+                  "revenue": 2880,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 1.5,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 3360,
+                  "impressions": 56000,
+                  "clicks": 2240,
+                  "conversions": 56,
+                  "revenue": 6720,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 1.5,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 3840,
+                  "impressions": 64000,
+                  "clicks": 2560,
+                  "conversions": 64,
+                  "revenue": 7680,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 1.5,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 2400,
+                  "impressions": 40000,
+                  "clicks": 1600,
+                  "conversions": 40,
+                  "revenue": 4800,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 1.5,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_gc_tiktok_retargeting",
+              "campaignName": "Glow Cosmetics - Retargeting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_gc_tiktok_retargeting",
+                "name": "Engaged 7 days"
+              },
+              "ad": {
+                "adId": "ad_gc_tiktok_retargeting",
+                "adName": "Restock - Spark"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 1600,
+                  "impressions": 16000,
+                  "clicks": 400,
+                  "conversions": 20,
+                  "revenue": 4000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 2000,
+                  "impressions": 20000,
+                  "clicks": 500,
+                  "conversions": 25,
+                  "revenue": 5000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 2400,
+                  "impressions": 24000,
+                  "clicks": 600,
+                  "conversions": 30,
+                  "revenue": 6000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1200,
+                  "impressions": 12000,
+                  "clicks": 300,
+                  "conversions": 15,
+                  "revenue": 3000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 2800,
+                  "impressions": 28000,
+                  "clicks": 700,
+                  "conversions": 35,
+                  "revenue": 7000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 3200,
+                  "impressions": 32000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 8000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 2000,
+                  "impressions": 20000,
+                  "clicks": 500,
+                  "conversions": 25,
+                  "revenue": 5000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fitfuel",
+      "name": "FitFuel",
+      "platforms": [
+        {
+          "platform": "meta",
+          "accountId": "act_88421003",
+          "campaigns": [
+            {
+              "campaignId": "cmp_ff_meta_prospecting",
+              "campaignName": "FitFuel - Prospecting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_ff_meta_prospecting",
+                "name": "Fitness interest"
+              },
+              "ad": {
+                "adId": "ad_ff_meta_prospecting",
+                "adName": "Trial Pack - Video"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 6400,
+                  "impressions": 32000,
+                  "clicks": 640,
+                  "conversions": 16,
+                  "revenue": 12800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 10,
+                  "cpm": 200,
+                  "cpa": 400,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 8000,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 20,
+                  "revenue": 16000,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 10,
+                  "cpm": 200,
+                  "cpa": 400,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 9600,
+                  "impressions": 48000,
+                  "clicks": 960,
+                  "conversions": 24,
+                  "revenue": 19200,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 10,
+                  "cpm": 200,
+                  "cpa": 400,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 4800,
+                  "impressions": 24000,
+                  "clicks": 480,
+                  "conversions": 12,
+                  "revenue": 9600,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 10,
+                  "cpm": 200,
+                  "cpa": 400,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 11200,
+                  "impressions": 56000,
+                  "clicks": 1120,
+                  "conversions": 28,
+                  "revenue": 22400,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 10,
+                  "cpm": 200,
+                  "cpa": 400,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 12800,
+                  "impressions": 64000,
+                  "clicks": 1280,
+                  "conversions": 32,
+                  "revenue": 25600,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 10,
+                  "cpm": 200,
+                  "cpa": 400,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 8000,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 20,
+                  "revenue": 16000,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 10,
+                  "cpm": 200,
+                  "cpa": 400,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_ff_meta_retargeting",
+              "campaignName": "FitFuel - Retargeting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_ff_meta_retargeting",
+                "name": "Purchasers 60 days"
+              },
+              "ad": {
+                "adId": "ad_ff_meta_retargeting",
+                "adName": "Subscribe and Save - Image"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 2880,
+                  "impressions": 16000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 10080,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 3.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 3600,
+                  "impressions": 20000,
+                  "clicks": 600,
+                  "conversions": 30,
+                  "revenue": 12600,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 3.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 4320,
+                  "impressions": 24000,
+                  "clicks": 720,
+                  "conversions": 36,
+                  "revenue": 15120,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 3.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 2160,
+                  "impressions": 12000,
+                  "clicks": 360,
+                  "conversions": 18,
+                  "revenue": 7560,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 3.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 5040,
+                  "impressions": 28000,
+                  "clicks": 840,
+                  "conversions": 42,
+                  "revenue": 17640,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 3.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 5760,
+                  "impressions": 32000,
+                  "clicks": 960,
+                  "conversions": 48,
+                  "revenue": 20160,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 3.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 3600,
+                  "impressions": 20000,
+                  "clicks": 600,
+                  "conversions": 30,
+                  "revenue": 12600,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 6,
+                  "cpm": 180,
+                  "cpa": 120,
+                  "roas": 3.5,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platform": "google",
+          "accountId": "482-110-2203",
+          "campaigns": [
+            {
+              "campaignId": "cmp_ff_google_search",
+              "campaignName": "FitFuel - Search",
+              "adGroup": {
+                "kind": "ad_group",
+                "id": "ag_ff_google_search",
+                "name": "Brand and protein"
+              },
+              "ad": {
+                "adId": "ad_ff_google_search",
+                "adName": "FitFuel Search - Text"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 3200,
+                  "impressions": 16000,
+                  "clicks": 640,
+                  "conversions": 32,
+                  "revenue": 19200,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 5,
+                  "cpm": 200,
+                  "cpa": 100,
+                  "roas": 6,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 4000,
+                  "impressions": 20000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 24000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 5,
+                  "cpm": 200,
+                  "cpa": 100,
+                  "roas": 6,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 4800,
+                  "impressions": 24000,
+                  "clicks": 960,
+                  "conversions": 48,
+                  "revenue": 28800,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 5,
+                  "cpm": 200,
+                  "cpa": 100,
+                  "roas": 6,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 2400,
+                  "impressions": 12000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 14400,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 5,
+                  "cpm": 200,
+                  "cpa": 100,
+                  "roas": 6,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 5600,
+                  "impressions": 28000,
+                  "clicks": 1120,
+                  "conversions": 56,
+                  "revenue": 33600,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 5,
+                  "cpm": 200,
+                  "cpa": 100,
+                  "roas": 6,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 6400,
+                  "impressions": 32000,
+                  "clicks": 1280,
+                  "conversions": 64,
+                  "revenue": 38400,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 5,
+                  "cpm": 200,
+                  "cpa": 100,
+                  "roas": 6,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 4000,
+                  "impressions": 20000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 24000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 5,
+                  "cpm": 200,
+                  "cpa": 100,
+                  "roas": 6,
+                  "conversionRate": 0.05
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_ff_google_pmax",
+              "campaignName": "FitFuel - Performance Max",
+              "adGroup": {
+                "kind": "ad_group",
+                "id": "ag_ff_google_pmax",
+                "name": "Supplements"
+              },
+              "ad": {
+                "adId": "ad_ff_google_pmax",
+                "adName": "Fuel Catalog - Feed"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 3200,
+                  "impressions": 32000,
+                  "clicks": 800,
+                  "conversions": 32,
+                  "revenue": 16000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 4000,
+                  "impressions": 40000,
+                  "clicks": 1000,
+                  "conversions": 40,
+                  "revenue": 20000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 4800,
+                  "impressions": 48000,
+                  "clicks": 1200,
+                  "conversions": 48,
+                  "revenue": 24000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 2400,
+                  "impressions": 24000,
+                  "clicks": 600,
+                  "conversions": 24,
+                  "revenue": 12000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 5600,
+                  "impressions": 56000,
+                  "clicks": 1400,
+                  "conversions": 56,
+                  "revenue": 28000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 6400,
+                  "impressions": 64000,
+                  "clicks": 1600,
+                  "conversions": 64,
+                  "revenue": 32000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 4000,
+                  "impressions": 40000,
+                  "clicks": 1000,
+                  "conversions": 40,
+                  "revenue": 20000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platform": "tiktok",
+          "accountId": "7123456789012345003",
+          "campaigns": [
+            {
+              "campaignId": "cmp_ff_tiktok_prospecting",
+              "campaignName": "FitFuel - Prospecting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_ff_tiktok_prospecting",
+                "name": "Gym creators"
+              },
+              "ad": {
+                "adId": "ad_ff_tiktok_prospecting",
+                "adName": "Shaker UGC - Spark"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 3200,
+                  "impressions": 32000,
+                  "clicks": 1280,
+                  "conversions": 32,
+                  "revenue": 8000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 2.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 4000,
+                  "impressions": 40000,
+                  "clicks": 1600,
+                  "conversions": 40,
+                  "revenue": 10000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 2.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 4800,
+                  "impressions": 48000,
+                  "clicks": 1920,
+                  "conversions": 48,
+                  "revenue": 12000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 2.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 2400,
+                  "impressions": 24000,
+                  "clicks": 960,
+                  "conversions": 24,
+                  "revenue": 6000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 2.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 5600,
+                  "impressions": 56000,
+                  "clicks": 2240,
+                  "conversions": 56,
+                  "revenue": 14000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 2.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 6400,
+                  "impressions": 64000,
+                  "clicks": 2560,
+                  "conversions": 64,
+                  "revenue": 16000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 2.5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 4000,
+                  "impressions": 40000,
+                  "clicks": 1600,
+                  "conversions": 40,
+                  "revenue": 10000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 2.5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 2.5,
+                  "conversionRate": 0.025
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_ff_tiktok_retargeting",
+              "campaignName": "FitFuel - Retargeting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_ff_tiktok_retargeting",
+                "name": "Profile visits"
+              },
+              "ad": {
+                "adId": "ad_ff_tiktok_retargeting",
+                "adName": "Flavor Drop - Spark"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 1920,
+                  "impressions": 16000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 5760,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 4,
+                  "cpm": 120,
+                  "cpa": 80,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 2400,
+                  "impressions": 20000,
+                  "clicks": 600,
+                  "conversions": 30,
+                  "revenue": 7200,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 4,
+                  "cpm": 120,
+                  "cpa": 80,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 2880,
+                  "impressions": 24000,
+                  "clicks": 720,
+                  "conversions": 36,
+                  "revenue": 8640,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 4,
+                  "cpm": 120,
+                  "cpa": 80,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1440,
+                  "impressions": 12000,
+                  "clicks": 360,
+                  "conversions": 18,
+                  "revenue": 4320,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 4,
+                  "cpm": 120,
+                  "cpa": 80,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 3360,
+                  "impressions": 28000,
+                  "clicks": 840,
+                  "conversions": 42,
+                  "revenue": 10080,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 4,
+                  "cpm": 120,
+                  "cpa": 80,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 3840,
+                  "impressions": 32000,
+                  "clicks": 960,
+                  "conversions": 48,
+                  "revenue": 11520,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 4,
+                  "cpm": 120,
+                  "cpa": 80,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 2400,
+                  "impressions": 20000,
+                  "clicks": 600,
+                  "conversions": 30,
+                  "revenue": 7200,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 4,
+                  "cpm": 120,
+                  "cpa": 80,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homenest",
+      "name": "HomeNest",
+      "platforms": [
+        {
+          "platform": "meta",
+          "accountId": "act_88421004",
+          "campaigns": [
+            {
+              "campaignId": "cmp_hn_meta_prospecting",
+              "campaignName": "HomeNest - Prospecting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_hn_meta_prospecting",
+                "name": "Home decor interest"
+              },
+              "ad": {
+                "adId": "ad_hn_meta_prospecting",
+                "adName": "Room Refresh - Video"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 1920,
+                  "impressions": 16000,
+                  "clicks": 240,
+                  "conversions": 12,
+                  "revenue": 5760,
+                  "currency": "INR",
+                  "ctr": 0.015,
+                  "cpc": 8,
+                  "cpm": 120,
+                  "cpa": 160,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 2400,
+                  "impressions": 20000,
+                  "clicks": 300,
+                  "conversions": 15,
+                  "revenue": 7200,
+                  "currency": "INR",
+                  "ctr": 0.015,
+                  "cpc": 8,
+                  "cpm": 120,
+                  "cpa": 160,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 2880,
+                  "impressions": 24000,
+                  "clicks": 360,
+                  "conversions": 18,
+                  "revenue": 8640,
+                  "currency": "INR",
+                  "ctr": 0.015,
+                  "cpc": 8,
+                  "cpm": 120,
+                  "cpa": 160,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1440,
+                  "impressions": 12000,
+                  "clicks": 180,
+                  "conversions": 9,
+                  "revenue": 4320,
+                  "currency": "INR",
+                  "ctr": 0.015,
+                  "cpc": 8,
+                  "cpm": 120,
+                  "cpa": 160,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 3360,
+                  "impressions": 28000,
+                  "clicks": 420,
+                  "conversions": 21,
+                  "revenue": 10080,
+                  "currency": "INR",
+                  "ctr": 0.015,
+                  "cpc": 8,
+                  "cpm": 120,
+                  "cpa": 160,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 3840,
+                  "impressions": 32000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 11520,
+                  "currency": "INR",
+                  "ctr": 0.015,
+                  "cpc": 8,
+                  "cpm": 120,
+                  "cpa": 160,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 2400,
+                  "impressions": 20000,
+                  "clicks": 300,
+                  "conversions": 15,
+                  "revenue": 7200,
+                  "currency": "INR",
+                  "ctr": 0.015,
+                  "cpc": 8,
+                  "cpm": 120,
+                  "cpa": 160,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_hn_meta_retargeting",
+              "campaignName": "HomeNest - Retargeting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_hn_meta_retargeting",
+                "name": "View content 14 days"
+              },
+              "ad": {
+                "adId": "ad_hn_meta_retargeting",
+                "adName": "Finish the Room - Carousel"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 1600,
+                  "impressions": 16000,
+                  "clicks": 400,
+                  "conversions": 20,
+                  "revenue": 8000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 2000,
+                  "impressions": 20000,
+                  "clicks": 500,
+                  "conversions": 25,
+                  "revenue": 10000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 2400,
+                  "impressions": 24000,
+                  "clicks": 600,
+                  "conversions": 30,
+                  "revenue": 12000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1200,
+                  "impressions": 12000,
+                  "clicks": 300,
+                  "conversions": 15,
+                  "revenue": 6000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 2800,
+                  "impressions": 28000,
+                  "clicks": 700,
+                  "conversions": 35,
+                  "revenue": 14000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 3200,
+                  "impressions": 32000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 16000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 2000,
+                  "impressions": 20000,
+                  "clicks": 500,
+                  "conversions": 25,
+                  "revenue": 10000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 4,
+                  "cpm": 100,
+                  "cpa": 80,
+                  "roas": 5,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platform": "google",
+          "accountId": "482-110-2204",
+          "campaigns": [
+            {
+              "campaignId": "cmp_hn_google_search",
+              "campaignName": "HomeNest - Search",
+              "adGroup": {
+                "kind": "ad_group",
+                "id": "ag_hn_google_search",
+                "name": "Category furniture"
+              },
+              "ad": {
+                "adId": "ad_hn_google_search",
+                "adName": "HomeNest Search - Text"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 4800,
+                  "impressions": 16000,
+                  "clicks": 400,
+                  "conversions": 16,
+                  "revenue": 24000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 12,
+                  "cpm": 300,
+                  "cpa": 300,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 6000,
+                  "impressions": 20000,
+                  "clicks": 500,
+                  "conversions": 20,
+                  "revenue": 30000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 12,
+                  "cpm": 300,
+                  "cpa": 300,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 7200,
+                  "impressions": 24000,
+                  "clicks": 600,
+                  "conversions": 24,
+                  "revenue": 36000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 12,
+                  "cpm": 300,
+                  "cpa": 300,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 3600,
+                  "impressions": 12000,
+                  "clicks": 300,
+                  "conversions": 12,
+                  "revenue": 18000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 12,
+                  "cpm": 300,
+                  "cpa": 300,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 8400,
+                  "impressions": 28000,
+                  "clicks": 700,
+                  "conversions": 28,
+                  "revenue": 42000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 12,
+                  "cpm": 300,
+                  "cpa": 300,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 9600,
+                  "impressions": 32000,
+                  "clicks": 800,
+                  "conversions": 32,
+                  "revenue": 48000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 12,
+                  "cpm": 300,
+                  "cpa": 300,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 6000,
+                  "impressions": 20000,
+                  "clicks": 500,
+                  "conversions": 20,
+                  "revenue": 30000,
+                  "currency": "INR",
+                  "ctr": 0.025,
+                  "cpc": 12,
+                  "cpm": 300,
+                  "cpa": 300,
+                  "roas": 5,
+                  "conversionRate": 0.04
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_hn_google_pmax",
+              "campaignName": "HomeNest - Performance Max",
+              "adGroup": {
+                "kind": "ad_group",
+                "id": "ag_hn_google_pmax",
+                "name": "Catalog home"
+              },
+              "ad": {
+                "adId": "ad_hn_google_pmax",
+                "adName": "Nest Catalog - Feed"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 5120,
+                  "impressions": 32000,
+                  "clicks": 640,
+                  "conversions": 32,
+                  "revenue": 23040,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 6400,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 28800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 7680,
+                  "impressions": 48000,
+                  "clicks": 960,
+                  "conversions": 48,
+                  "revenue": 34560,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 3840,
+                  "impressions": 24000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 17280,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 8960,
+                  "impressions": 56000,
+                  "clicks": 1120,
+                  "conversions": 56,
+                  "revenue": 40320,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 10240,
+                  "impressions": 64000,
+                  "clicks": 1280,
+                  "conversions": 64,
+                  "revenue": 46080,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 6400,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 40,
+                  "revenue": 28800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4.5,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platform": "tiktok",
+          "accountId": "7123456789012345004",
+          "campaigns": [
+            {
+              "campaignId": "cmp_hn_tiktok_prospecting",
+              "campaignName": "HomeNest - Prospecting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_hn_tiktok_prospecting",
+                "name": "Home DIY"
+              },
+              "ad": {
+                "adId": "ad_hn_tiktok_prospecting",
+                "adName": "Before After - Spark"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 1920,
+                  "impressions": 32000,
+                  "clicks": 960,
+                  "conversions": 24,
+                  "revenue": 3840,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 2,
+                  "cpm": 60,
+                  "cpa": 80,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 2400,
+                  "impressions": 40000,
+                  "clicks": 1200,
+                  "conversions": 30,
+                  "revenue": 4800,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 2,
+                  "cpm": 60,
+                  "cpa": 80,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 2880,
+                  "impressions": 48000,
+                  "clicks": 1440,
+                  "conversions": 36,
+                  "revenue": 5760,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 2,
+                  "cpm": 60,
+                  "cpa": 80,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1440,
+                  "impressions": 24000,
+                  "clicks": 720,
+                  "conversions": 18,
+                  "revenue": 2880,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 2,
+                  "cpm": 60,
+                  "cpa": 80,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 3360,
+                  "impressions": 56000,
+                  "clicks": 1680,
+                  "conversions": 42,
+                  "revenue": 6720,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 2,
+                  "cpm": 60,
+                  "cpa": 80,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 3840,
+                  "impressions": 64000,
+                  "clicks": 1920,
+                  "conversions": 48,
+                  "revenue": 7680,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 2,
+                  "cpm": 60,
+                  "cpa": 80,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 2400,
+                  "impressions": 40000,
+                  "clicks": 1200,
+                  "conversions": 30,
+                  "revenue": 4800,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 2,
+                  "cpm": 60,
+                  "cpa": 80,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_hn_tiktok_retargeting",
+              "campaignName": "HomeNest - Retargeting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_hn_tiktok_retargeting",
+                "name": "Video viewers 7 days"
+              },
+              "ad": {
+                "adId": "ad_hn_tiktok_retargeting",
+                "adName": "Weekend Sale - Spark"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 960,
+                  "impressions": 16000,
+                  "clicks": 320,
+                  "conversions": 16,
+                  "revenue": 2400,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 3,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 1200,
+                  "impressions": 20000,
+                  "clicks": 400,
+                  "conversions": 20,
+                  "revenue": 3000,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 3,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 1440,
+                  "impressions": 24000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 3600,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 3,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 720,
+                  "impressions": 12000,
+                  "clicks": 240,
+                  "conversions": 12,
+                  "revenue": 1800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 3,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 1680,
+                  "impressions": 28000,
+                  "clicks": 560,
+                  "conversions": 28,
+                  "revenue": 4200,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 3,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 1920,
+                  "impressions": 32000,
+                  "clicks": 640,
+                  "conversions": 32,
+                  "revenue": 4800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 3,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 1200,
+                  "impressions": 20000,
+                  "clicks": 400,
+                  "conversions": 20,
+                  "revenue": 3000,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 3,
+                  "cpm": 60,
+                  "cpa": 60,
+                  "roas": 2.5,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technova",
+      "name": "TechNova",
+      "platforms": [
+        {
+          "platform": "meta",
+          "accountId": "act_88421005",
+          "campaigns": [
+            {
+              "campaignId": "cmp_tn_meta_prospecting",
+              "campaignName": "TechNova - Prospecting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_tn_meta_prospecting",
+                "name": "Tech enthusiasts"
+              },
+              "ad": {
+                "adId": "ad_tn_meta_prospecting",
+                "adName": "Earbuds Launch - Video"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 4800,
+                  "impressions": 32000,
+                  "clicks": 320,
+                  "conversions": 8,
+                  "revenue": 14400,
+                  "currency": "INR",
+                  "ctr": 0.01,
+                  "cpc": 15,
+                  "cpm": 150,
+                  "cpa": 600,
+                  "roas": 3,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 6000,
+                  "impressions": 40000,
+                  "clicks": 400,
+                  "conversions": 10,
+                  "revenue": 18000,
+                  "currency": "INR",
+                  "ctr": 0.01,
+                  "cpc": 15,
+                  "cpm": 150,
+                  "cpa": 600,
+                  "roas": 3,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 7200,
+                  "impressions": 48000,
+                  "clicks": 480,
+                  "conversions": 12,
+                  "revenue": 21600,
+                  "currency": "INR",
+                  "ctr": 0.01,
+                  "cpc": 15,
+                  "cpm": 150,
+                  "cpa": 600,
+                  "roas": 3,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 3600,
+                  "impressions": 24000,
+                  "clicks": 240,
+                  "conversions": 6,
+                  "revenue": 10800,
+                  "currency": "INR",
+                  "ctr": 0.01,
+                  "cpc": 15,
+                  "cpm": 150,
+                  "cpa": 600,
+                  "roas": 3,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 8400,
+                  "impressions": 56000,
+                  "clicks": 560,
+                  "conversions": 14,
+                  "revenue": 25200,
+                  "currency": "INR",
+                  "ctr": 0.01,
+                  "cpc": 15,
+                  "cpm": 150,
+                  "cpa": 600,
+                  "roas": 3,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 9600,
+                  "impressions": 64000,
+                  "clicks": 640,
+                  "conversions": 16,
+                  "revenue": 28800,
+                  "currency": "INR",
+                  "ctr": 0.01,
+                  "cpc": 15,
+                  "cpm": 150,
+                  "cpa": 600,
+                  "roas": 3,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 6000,
+                  "impressions": 40000,
+                  "clicks": 400,
+                  "conversions": 10,
+                  "revenue": 18000,
+                  "currency": "INR",
+                  "ctr": 0.01,
+                  "cpc": 15,
+                  "cpm": 150,
+                  "cpa": 600,
+                  "roas": 3,
+                  "conversionRate": 0.025
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_tn_meta_retargeting",
+              "campaignName": "TechNova - Retargeting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_tn_meta_retargeting",
+                "name": "Product viewers"
+              },
+              "ad": {
+                "adId": "ad_tn_meta_retargeting",
+                "adName": "Checkout Nudge - Carousel"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 2560,
+                  "impressions": 16000,
+                  "clicks": 320,
+                  "conversions": 16,
+                  "revenue": 10240,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 3200,
+                  "impressions": 20000,
+                  "clicks": 400,
+                  "conversions": 20,
+                  "revenue": 12800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 3840,
+                  "impressions": 24000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 15360,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1920,
+                  "impressions": 12000,
+                  "clicks": 240,
+                  "conversions": 12,
+                  "revenue": 7680,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 4480,
+                  "impressions": 28000,
+                  "clicks": 560,
+                  "conversions": 28,
+                  "revenue": 17920,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 5120,
+                  "impressions": 32000,
+                  "clicks": 640,
+                  "conversions": 32,
+                  "revenue": 20480,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 3200,
+                  "impressions": 20000,
+                  "clicks": 400,
+                  "conversions": 20,
+                  "revenue": 12800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 8,
+                  "cpm": 160,
+                  "cpa": 160,
+                  "roas": 4,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platform": "google",
+          "accountId": "482-110-2205",
+          "campaigns": [
+            {
+              "campaignId": "cmp_tn_google_search",
+              "campaignName": "TechNova - Search",
+              "adGroup": {
+                "kind": "ad_group",
+                "id": "ag_tn_google_search",
+                "name": "Brand and model"
+              },
+              "ad": {
+                "adId": "ad_tn_google_search",
+                "adName": "TechNova Search - Text"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 6400,
+                  "impressions": 16000,
+                  "clicks": 640,
+                  "conversions": 16,
+                  "revenue": 38400,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 10,
+                  "cpm": 400,
+                  "cpa": 400,
+                  "roas": 6,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 8000,
+                  "impressions": 20000,
+                  "clicks": 800,
+                  "conversions": 20,
+                  "revenue": 48000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 10,
+                  "cpm": 400,
+                  "cpa": 400,
+                  "roas": 6,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 9600,
+                  "impressions": 24000,
+                  "clicks": 960,
+                  "conversions": 24,
+                  "revenue": 57600,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 10,
+                  "cpm": 400,
+                  "cpa": 400,
+                  "roas": 6,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 4800,
+                  "impressions": 12000,
+                  "clicks": 480,
+                  "conversions": 12,
+                  "revenue": 28800,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 10,
+                  "cpm": 400,
+                  "cpa": 400,
+                  "roas": 6,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 11200,
+                  "impressions": 28000,
+                  "clicks": 1120,
+                  "conversions": 28,
+                  "revenue": 67200,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 10,
+                  "cpm": 400,
+                  "cpa": 400,
+                  "roas": 6,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 12800,
+                  "impressions": 32000,
+                  "clicks": 1280,
+                  "conversions": 32,
+                  "revenue": 76800,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 10,
+                  "cpm": 400,
+                  "cpa": 400,
+                  "roas": 6,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 8000,
+                  "impressions": 20000,
+                  "clicks": 800,
+                  "conversions": 20,
+                  "revenue": 48000,
+                  "currency": "INR",
+                  "ctr": 0.04,
+                  "cpc": 10,
+                  "cpm": 400,
+                  "cpa": 400,
+                  "roas": 6,
+                  "conversionRate": 0.025
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_tn_google_pmax",
+              "campaignName": "TechNova - Performance Max",
+              "adGroup": {
+                "kind": "ad_group",
+                "id": "ag_tn_google_pmax",
+                "name": "Electronics"
+              },
+              "ad": {
+                "adId": "ad_tn_google_pmax",
+                "adName": "Nova Catalog - Feed"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 7680,
+                  "impressions": 32000,
+                  "clicks": 640,
+                  "conversions": 16,
+                  "revenue": 38400,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 12,
+                  "cpm": 240,
+                  "cpa": 480,
+                  "roas": 5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 9600,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 20,
+                  "revenue": 48000,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 12,
+                  "cpm": 240,
+                  "cpa": 480,
+                  "roas": 5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 11520,
+                  "impressions": 48000,
+                  "clicks": 960,
+                  "conversions": 24,
+                  "revenue": 57600,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 12,
+                  "cpm": 240,
+                  "cpa": 480,
+                  "roas": 5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 5760,
+                  "impressions": 24000,
+                  "clicks": 480,
+                  "conversions": 12,
+                  "revenue": 28800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 12,
+                  "cpm": 240,
+                  "cpa": 480,
+                  "roas": 5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 13440,
+                  "impressions": 56000,
+                  "clicks": 1120,
+                  "conversions": 28,
+                  "revenue": 67200,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 12,
+                  "cpm": 240,
+                  "cpa": 480,
+                  "roas": 5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 15360,
+                  "impressions": 64000,
+                  "clicks": 1280,
+                  "conversions": 32,
+                  "revenue": 76800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 12,
+                  "cpm": 240,
+                  "cpa": 480,
+                  "roas": 5,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 9600,
+                  "impressions": 40000,
+                  "clicks": 800,
+                  "conversions": 20,
+                  "revenue": 48000,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 12,
+                  "cpm": 240,
+                  "cpa": 480,
+                  "roas": 5,
+                  "conversionRate": 0.025
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platform": "tiktok",
+          "accountId": "7123456789012345005",
+          "campaigns": [
+            {
+              "campaignId": "cmp_tn_tiktok_prospecting",
+              "campaignName": "TechNova - Prospecting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_tn_tiktok_prospecting",
+                "name": "Gadget creators"
+              },
+              "ad": {
+                "adId": "ad_tn_tiktok_prospecting",
+                "adName": "Unbox - Spark"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 2880,
+                  "impressions": 32000,
+                  "clicks": 960,
+                  "conversions": 24,
+                  "revenue": 5760,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 3,
+                  "cpm": 90,
+                  "cpa": 120,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 3600,
+                  "impressions": 40000,
+                  "clicks": 1200,
+                  "conversions": 30,
+                  "revenue": 7200,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 3,
+                  "cpm": 90,
+                  "cpa": 120,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 4320,
+                  "impressions": 48000,
+                  "clicks": 1440,
+                  "conversions": 36,
+                  "revenue": 8640,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 3,
+                  "cpm": 90,
+                  "cpa": 120,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 2160,
+                  "impressions": 24000,
+                  "clicks": 720,
+                  "conversions": 18,
+                  "revenue": 4320,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 3,
+                  "cpm": 90,
+                  "cpa": 120,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 5040,
+                  "impressions": 56000,
+                  "clicks": 1680,
+                  "conversions": 42,
+                  "revenue": 10080,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 3,
+                  "cpm": 90,
+                  "cpa": 120,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 5760,
+                  "impressions": 64000,
+                  "clicks": 1920,
+                  "conversions": 48,
+                  "revenue": 11520,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 3,
+                  "cpm": 90,
+                  "cpa": 120,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 3600,
+                  "impressions": 40000,
+                  "clicks": 1200,
+                  "conversions": 30,
+                  "revenue": 7200,
+                  "currency": "INR",
+                  "ctr": 0.03,
+                  "cpc": 3,
+                  "cpm": 90,
+                  "cpa": 120,
+                  "roas": 2,
+                  "conversionRate": 0.025
+                }
+              ]
+            },
+            {
+              "campaignId": "cmp_tn_tiktok_retargeting",
+              "campaignName": "TechNova - Retargeting",
+              "adGroup": {
+                "kind": "ad_set",
+                "id": "as_tn_tiktok_retargeting",
+                "name": "Engaged shoppers"
+              },
+              "ad": {
+                "adId": "ad_tn_tiktok_retargeting",
+                "adName": "Bundle Offer - Spark"
+              },
+              "daily": [
+                {
+                  "date": "2026-11-24",
+                  "spend": 1600,
+                  "impressions": 16000,
+                  "clicks": 320,
+                  "conversions": 16,
+                  "revenue": 4800,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-25",
+                  "spend": 2000,
+                  "impressions": 20000,
+                  "clicks": 400,
+                  "conversions": 20,
+                  "revenue": 6000,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-26",
+                  "spend": 2400,
+                  "impressions": 24000,
+                  "clicks": 480,
+                  "conversions": 24,
+                  "revenue": 7200,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-27",
+                  "spend": 1200,
+                  "impressions": 12000,
+                  "clicks": 240,
+                  "conversions": 12,
+                  "revenue": 3600,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-28",
+                  "spend": 2800,
+                  "impressions": 28000,
+                  "clicks": 560,
+                  "conversions": 28,
+                  "revenue": 8400,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-29",
+                  "spend": 3200,
+                  "impressions": 32000,
+                  "clicks": 640,
+                  "conversions": 32,
+                  "revenue": 9600,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                },
+                {
+                  "date": "2026-11-30",
+                  "spend": 2000,
+                  "impressions": 20000,
+                  "clicks": 400,
+                  "conversions": 20,
+                  "revenue": 6000,
+                  "currency": "INR",
+                  "ctr": 0.02,
+                  "cpc": 5,
+                  "cpm": 100,
+                  "cpa": 100,
+                  "roas": 3,
+                  "conversionRate": 0.05
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

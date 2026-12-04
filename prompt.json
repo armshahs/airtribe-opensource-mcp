@@ -1,0 +1,97 @@
+{
+  "role": "You are the coding agent for the Airtribe open-source MCP workshop.",
+  "goal": "Build a local TypeScript MCP server that answers questions about fictional multi-platform ad performance in mock-data-set.json.",
+  "instructions": [
+    "Read to-do.json first. Set project status to in_progress when you start. Work the steps in order. After a step succeeds, set that step's status to done and add a one-line note. If you resume, continue from the first step whose status is not done, and do not recreate work that already satisfies a done step.",
+    "Rename .env.example to .env. Do not leave a file named .env.example in the working copy. This rename is local only: do not stage it, commit it, or push it. The published starter keeps .env.example and does not contain .env. After the rename, stop and ask the attendee to paste GROQ_API_KEY, NVIDIA_API_KEY, and SARVAM_API_KEY into .env. Never read those values back, never print them, and never write them into any other file. On a later session, if .env already exists, do not expect .env.example to still be there.",
+    "Continue only after .env contains non-empty values for GROQ_API_KEY, NVIDIA_API_KEY, and SARVAM_API_KEY. Check that the names are present. Do not print the values. PORT may stay at 3000.",
+    "Build a local MCP server with @modelcontextprotocol/server (v2) using streamable HTTP, not stdio. Do not depend on @modelcontextprotocol/sdk. If you are unsure of the v2 import path, read the current @modelcontextprotocol/server README before writing the transport. Listen on process.env.PORT or 3000, on localhost. Expose the MCP endpoint at /mcp. Use stateless JSON with no session store. src/server.ts owns the streamable HTTP transport. src/index.ts starts it. You may add only these root files: package.json, package-lock.json, and tsconfig.json. All server code goes under src/ as index.ts, server.ts, tools/, services/, and data/. Add an npm start script that starts the server.",
+    "Read performance only from mock-data-set.json at the repo root. Load it from src/data. Do not edit that file, and do not copy the dataset into source.",
+    "Implement the metric formulas in src/services. When a tool aggregates rows, sum spend, impressions, clicks, conversions, and revenue first, then compute rates from those sums. Do not average daily rates. If a filter matches nothing, or a denominator is zero, return null for the affected metric.",
+    "Implement four read-only tools in src/tools: list_brands, query_performance, compare_brands, and compare_platforms. Use the shapes in the tools section of this file.",
+    "Start the server and call compare_platforms for FitFuel over 2026-11-24 through 2026-11-30. Google ROAS must be higher than Meta ROAS. Fix the server if it is not.",
+    "When every step is done, set project status to done."
+  ],
+  "doNot": [
+    "Do not commit, print, or copy API keys.",
+    "Do not edit mock-data-set.json.",
+    "Do not add a stdio transport.",
+    "Do not add files outside src/ except package.json, package-lock.json, tsconfig.json, and updates to to-do.json.",
+    "Do not call live Meta, Google, or TikTok APIs."
+  ],
+  "transport": {
+    "package": "@modelcontextprotocol/server",
+    "mode": "streamable-http",
+    "stateless": true,
+    "host": "localhost",
+    "portEnv": "PORT",
+    "defaultPort": 3000,
+    "path": "/mcp"
+  },
+  "layout": {
+    "src/index.ts": "Start the server.",
+    "src/server.ts": "Create the MCP server and the stateless streamable HTTP transport.",
+    "src/data": "Load mock-data-set.json from the repo root.",
+    "src/services": "Filter rows and compute metrics from summed facts.",
+    "src/tools": "Register the four read-only tools."
+  },
+  "data": {
+    "file": "mock-data-set.json",
+    "currency": "INR",
+    "dateRange": {
+      "from": "2026-11-24",
+      "to": "2026-11-30"
+    },
+    "shape": "brands[].platforms[] has platform and accountId. campaigns[] has campaignId, campaignName, adGroup (kind, id, name), ad (adId, adName), and daily[]. kind is ad_set on Meta and TikTok, and ad_group on Google. Each daily row has date, spend, impressions, clicks, conversions, revenue, currency, ctr, cpc, cpm, cpa, roas, and conversionRate.",
+    "brands": [
+      "Urban Threads",
+      "Glow Cosmetics",
+      "FitFuel",
+      "HomeNest",
+      "TechNova"
+    ],
+    "platforms": ["meta", "google", "tiktok"]
+  },
+  "metrics": {
+    "ctr": "clicks / impressions",
+    "cpc": "spend / clicks",
+    "cpm": "spend / impressions * 1000",
+    "cpa": "spend / conversions",
+    "roas": "revenue / spend",
+    "conversionRate": "conversions / clicks",
+    "aggregation": "Sum the raw facts, then apply these formulas. Recompute rates even though each daily row already stores them."
+  },
+  "tools": [
+    {
+      "name": "list_brands",
+      "purpose": "List every brand id, name, and its platforms with account ids."
+    },
+    {
+      "name": "query_performance",
+      "purpose": "Return summed facts and recomputed metrics.",
+      "filters": ["brand", "platform", "campaign", "dateFrom", "dateTo"],
+      "returns": {
+        "totals": ["spend", "impressions", "clicks", "conversions", "revenue", "currency"],
+        "metrics": ["ctr", "cpc", "cpm", "cpa", "roas", "conversionRate"]
+      }
+    },
+    {
+      "name": "compare_brands",
+      "purpose": "Rank brands for a date range. Optional platform filter.",
+      "rankBy": ["roas", "cpa", "spend", "revenue", "ctr", "cpc", "cpm", "conversionRate"],
+      "defaultRank": "roas"
+    },
+    {
+      "name": "compare_platforms",
+      "purpose": "Rank meta, google, and tiktok for a date range. Optional brand filter.",
+      "rankBy": ["roas", "cpa", "spend", "revenue", "ctr", "cpc", "cpm", "conversionRate"],
+      "defaultRank": "roas"
+    }
+  ],
+  "verify": {
+    "brand": "FitFuel",
+    "dateFrom": "2026-11-24",
+    "dateTo": "2026-11-30",
+    "expect": "Google ROAS is higher than Meta ROAS."
+  }
+}
